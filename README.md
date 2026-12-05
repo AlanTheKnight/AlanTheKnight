@@ -51,20 +51,4 @@
       <img width="100%" height="100%" src="certificates/cae.png" title="CAE" alt="CAE">
     </td>
   </tr>
-  <tr>
-    <td width="33.3%">
-     <img width="100%" height="100%" src="certificates/certificate-nto-finalist.png" alt="Сертификат об участии в Альметьевском хакатоне"/>
-    </td>
-    <td width="33.3%">
-     <img width="100%" height="100%" src="certificates/certificate-nti-talant.png" alt="Талант НТО"/>
-    </td>
-    <td width="33.3%">
-     <img width="100%" height="100%" src="certificates/certificate-nti-talant-ai.png" alt="Талант НТО"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="33.3%">
-     <img width="100%" height="100%" src="certificates/school-it-solutions-1.jpg" title="Школа IT-решений" alt="Школа IT-решений">
-    </td>
-  </tr>
 </table>
