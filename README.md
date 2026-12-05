@@ -27,6 +27,31 @@
   </tr>
 </table>
 
+## 🛠 Tech stack
+
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td><img alt="Python" src="https://img.shields.io/badge/Python-FF5C9E?style=flat-square&logo=python&logoColor=141321"/> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-FF5C9E?style=flat-square&logo=typescript&logoColor=141321"/> <img alt="Go" src="https://img.shields.io/badge/Go-FF5C9E?style=flat-square&logo=go&logoColor=141321"/> <img alt="SQL" src="https://img.shields.io/badge/SQL-FF5C9E?style=flat-square&logo=postgresql&logoColor=141321"/> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-FF5C9E?style=flat-square&logo=javascript&logoColor=141321"/> <img alt="Java" src="https://img.shields.io/badge/Java-FF5C9E?style=flat-square&logo=openjdk&logoColor=141321"/> <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-FF5C9E?style=flat-square&logo=cplusplus&logoColor=141321"/></td>
+  </tr>
+  <tr>
+    <td><b>Backend</b></td>
+    <td><img alt="Django" src="https://img.shields.io/badge/Django-FF5C9E?style=flat-square&logo=django&logoColor=141321"/> <img alt="Flask" src="https://img.shields.io/badge/Flask-FF5C9E?style=flat-square&logo=flask&logoColor=141321"/> <img alt="GoFiber" src="https://img.shields.io/badge/GoFiber-FF5C9E?style=flat-square&logo=go&logoColor=141321"/> <img alt="Gin" src="https://img.shields.io/badge/Gin-FF5C9E?style=flat-square&logo=gin&logoColor=141321"/> <img alt="ExpressJS" src="https://img.shields.io/badge/ExpressJS-FF5C9E?style=flat-square&logo=express&logoColor=141321"/> <img alt="REST APIs" src="https://img.shields.io/badge/REST%20APIs-FF5C9E?style=flat-square"/> <img alt="GraphQL" src="https://img.shields.io/badge/GraphQL-FF5C9E?style=flat-square&logo=graphql&logoColor=141321"/></td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td><img alt="React" src="https://img.shields.io/badge/React-FF5C9E?style=flat-square&logo=react&logoColor=141321"/> <img alt="NuxtJS" src="https://img.shields.io/badge/NuxtJS-FF5C9E?style=flat-square&logo=nuxtdotjs&logoColor=141321"/> <img alt="Vue 3" src="https://img.shields.io/badge/Vue%203-FF5C9E?style=flat-square&logo=vuedotjs&logoColor=141321"/> <img alt="React Native" src="https://img.shields.io/badge/React%20Native-FF5C9E?style=flat-square&logo=react&logoColor=141321"/> <img alt="PixiJS" src="https://img.shields.io/badge/PixiJS-FF5C9E?style=flat-square"/></td>
+  </tr>
+  <tr>
+    <td><b>Databases</b></td>
+    <td><img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-FF5C9E?style=flat-square&logo=postgresql&logoColor=141321"/> <img alt="PL/pgSQL" src="https://img.shields.io/badge/PL%2FpgSQL-FF5C9E?style=flat-square&logo=postgresql&logoColor=141321"/> <img alt="Firebase" src="https://img.shields.io/badge/Firebase-FF5C9E?style=flat-square&logo=firebase&logoColor=141321"/> <img alt="Redis" src="https://img.shields.io/badge/Redis-FF5C9E?style=flat-square&logo=redis&logoColor=141321"/></td>
+  </tr>
+  <tr>
+    <td><b>Infrastructure</b></td>
+    <td><img alt="Docker" src="https://img.shields.io/badge/Docker-FF5C9E?style=flat-square&logo=docker&logoColor=141321"/> <img alt="Docker Compose" src="https://img.shields.io/badge/Docker%20Compose-FF5C9E?style=flat-square&logo=docker&logoColor=141321"/> <img alt="Nginx" src="https://img.shields.io/badge/Nginx-FF5C9E?style=flat-square&logo=nginx&logoColor=141321"/> <img alt="Caddy" src="https://img.shields.io/badge/Caddy-FF5C9E?style=flat-square&logo=caddy&logoColor=141321"/> <img alt="GitHub CI/CD" src="https://img.shields.io/badge/GitHub%20CI%2FCD-FF5C9E?style=flat-square&logo=githubactions&logoColor=141321"/> <img alt="AWS S3" src="https://img.shields.io/badge/AWS%20S3-FF5C9E?style=flat-square&logo=amazons3&logoColor=141321"/> <img alt="Hetzner" src="https://img.shields.io/badge/Hetzner-FF5C9E?style=flat-square&logo=hetzner&logoColor=141321"/></td>
+  </tr>
+</table>
+
 ## 📊 Stats
 
 <table>
