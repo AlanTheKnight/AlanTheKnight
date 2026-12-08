@@ -16,7 +16,7 @@
   </tr>
   <tr>
     <td><a href="https://github.com/fm-projects/afishka"><img alt="Afishka" src="afishka.png"/></a></td>
-    <td><a href="https://github.com/fm-projects/nto-ats-leaderboard"><img alt="NTO ATS Leaderboard" src="nto-ats-lb.png"/></a></td>
+    <td><a href="https://github.com/AlanTheKnight/instaprep"><img alt="instaprep" src="instaprep.png"/></a></td>
   </tr>
   <tr>
     <td><a href="https://github.com/remgus/diary56x"><img alt="Diary56x" src="diary56x.png"/></a></td>
