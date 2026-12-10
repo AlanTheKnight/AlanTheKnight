@@ -10,20 +10,17 @@
   </tr>
   <tr>
     <td><a href="https://github.com/AlanTheKnight/chess-wrapped-2026"><img alt="Chess Wrapped 2026" src="chess-wrapped-2026.png"/></a></td>
-    <td><a href="https://github.com/AlanTheKnight/ton-city"><img alt="TON City" src="ton-city.png"/></a></td>
-  </tr>
-  <tr>
     <td><a href="https://github.com/fm-projects/teeth-check"><img alt="Teeth.Check" src="teeth-check.png"/></a></td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/fm-projects/afishka"><img alt="Afishka" src="afishka.png"/></a></td>
-  </tr>
-  <tr>
     <td><a href="https://github.com/AlanTheKnight/instaprep"><img alt="instaprep" src="instaprep.png"/></a></td>
-    <td><a href="https://github.com/AlanTheKnight/adventofcode2026"><img alt="Advent of Code 2026" src="adventofcode2026.png"/></a></td>
   </tr>
   <tr>
-    <td colspan="2">
-      <img alt="MathUp" src="mathup.png"/>
+    <td>
+    <img alt="MathUp" src="mathup.png"/>
     </td>
+    <td><a href="https://github.com/AlanTheKnight/adventofcode2026"><img alt="Advent of Code 2026" src="adventofcode2026.png"/></a></td>
   </tr>
 </table>
 
