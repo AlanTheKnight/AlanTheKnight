@@ -4,14 +4,10 @@
 
 <table>
   <tr>
-    <td colspan="2">
-      <a href="https://arisenote.com"><img alt="AriseNote" src="arisenote.png"/></a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2">
+    <td width="50%" valign="top"><a href="https://arisenote.com"><img alt="AriseNote" src="arisenote.png"/></a></td>
+    <td width="50%" valign="top">
       <a href="https://drive.google.com/file/d/16pgBHvTe87H7FH0wqmpuZSl-_D-gqNd2/view"><img alt="Takt: agentic procurement workspace" src="takt.jpg"/></a>
-      <p align="center">🏆 <b>Takt</b>: 1st place overall &amp; 1st place in the Lio track at the CSEE × OpenAI Hackathon 2026 · <a href="https://drive.google.com/file/d/16pgBHvTe87H7FH0wqmpuZSl-_D-gqNd2/view">Demo video</a></p>
+      <p align="center">🏆 <b>Takt</b>: 1st place overall &amp; Lio track, CSEE × OpenAI Hackathon 2026 · <a href="https://drive.google.com/file/d/16pgBHvTe87H7FH0wqmpuZSl-_D-gqNd2/view">Demo</a></p>
     </td>
   </tr>
   <tr>
