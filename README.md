@@ -9,6 +9,12 @@
     </td>
   </tr>
   <tr>
+    <td colspan="2">
+      <a href="https://drive.google.com/file/d/16pgBHvTe87H7FH0wqmpuZSl-_D-gqNd2/view"><img alt="Takt: agentic procurement workspace" src="takt.jpg"/></a>
+      <p align="center">🏆 <b>Takt</b>: 1st place overall &amp; 1st place in the Lio track at the CSEE × OpenAI Hackathon 2026 · <a href="https://drive.google.com/file/d/16pgBHvTe87H7FH0wqmpuZSl-_D-gqNd2/view">Demo video</a></p>
+    </td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/AlanTheKnight/chess-wrapped-2026"><img alt="Chess Wrapped 2026" src="chess-wrapped-2026.png"/></a></td>
     <td><a href="https://github.com/fm-projects/teeth-check"><img alt="Teeth.Check" src="teeth-check.png"/></a></td>
   </tr>

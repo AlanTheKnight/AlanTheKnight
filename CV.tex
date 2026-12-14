@@ -1,0 +1,203 @@
+%----------------------------------------------------------------------------------------
+% Maksim Gusev — Curriculum Vitae
+% Engine: pdfLaTeX  |  Paste into Overleaf and compile
+%----------------------------------------------------------------------------------------
+
+\documentclass[9pt, a4paper]{article}
+
+%--- Packages -----------------------------------------------------------------------
+\usepackage{iftex}
+\ifXeTeX
+  \usepackage{fontspec}  % Latin Modern with full Unicode (local builds with Tectonic/XeLaTeX)
+\else
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{lmodern}
+\fi
+\usepackage[margin=1.0cm, top=1.0cm, bottom=1.0cm]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{parskip}
+\usepackage{microtype}
+\usepackage{fontawesome5}
+
+%--- Colors -------------------------------------------------------------------------
+\definecolor{accent}{RGB}{40, 60, 120}
+\definecolor{linkcolor}{RGB}{40, 80, 160}
+
+%--- Hyperlinks ---------------------------------------------------------------------
+\hypersetup{
+  colorlinks=true,
+  urlcolor=linkcolor,
+  pdftitle={Maksim Gusev — CV},
+  pdfauthor={Maksim Gusev}
+}
+
+%--- Section formatting -------------------------------------------------------------
+\titleformat{\section}
+  {\normalsize\bfseries\color{accent}}
+  {}{0em}{}
+  [\vspace{-4pt}\textcolor{accent}{\rule{\linewidth}{0.4pt}}\vspace{1pt}]
+
+\titlespacing{\section}{0pt}{3pt}{2pt}
+
+%--- Custom commands ----------------------------------------------------------------
+
+\newcommand{\cventry}[4]{%
+  \noindent
+  \begin{tabularx}{\linewidth}{@{}X r@{}}
+    \textbf{#1} \textnormal{— #2} & \textit{\small #3} \\
+    \ifx&#4&\else \multicolumn{2}{@{}l@{}}{\small\textcolor{gray}{#4}} \\ \fi
+  \end{tabularx}%
+}
+
+\newcommand{\project}[5]{%
+  \noindent
+  \begin{tabularx}{\linewidth}{@{}X r@{}}
+    \textbf{\href{#2}{#1}} \textnormal{{\small\textcolor{gray}{| #3}}} & \textit{\small #4}
+  \end{tabularx}
+  \begin{itemize}[leftmargin=1.2em, topsep=0pt, itemsep=0pt, parsep=0pt]
+    #5
+  \end{itemize}
+  \vspace{2pt}
+}
+
+\newcommand{\skillrow}[2]{%
+  \noindent\textbf{#1:} #2\par\vspace{1pt}%
+}
+
+\pagestyle{empty}
+\setlength{\parskip}{0pt}
+
+%====================================================================================
+\begin{document}
+%====================================================================================
+
+%--- Header -------------------------------------------------------------------------
+\begin{center}
+  {\LARGE\bfseries Maksim Gusev}\\[4pt]
+  {\small
+    \faIcon{envelope}~\href{mailto:gus.makkusu@gmail.com}{gus.makkusu@gmail.com} \quad
+    \faIcon{phone}~\href{tel:+4917669372189}{+49 176 693 72189} \quad
+    \faIcon{github}~\href{https://github.com/AlanTheKnight}{AlanTheKnight} \quad
+    \faIcon{linkedin}~\href{https://www.linkedin.com/in/maksim-gus}{linkedin.com/in/maksim-gus}
+  }
+\end{center}
+
+\vspace{2pt}
+
+%--- Summary -----------------------------------------------------------------------
+\noindent
+Full-stack developer and Computer Science student at Technische Hochschule Ingolstadt.
+Shipping production-grade applications in Go and TypeScript with 2+ years of
+experience building consumer products with 15\,000+ MAU.
+
+\vspace{1pt}
+
+%--- Work Experience ---------------------------------------------------------------
+\section{Work Experience}
+
+\cventry{Full-Stack Developer (Working Student)}{adago GmbH}{Jan 2025 – present}{Mannheim, Germany}
+\begin{itemize}[leftmargin=1.2em, topsep=2pt, itemsep=0pt, parsep=0pt]
+  \item Built interactive supply chain graphs in React and AntV G6 (value chain, factory, transport, batch genealogy, world map) for enterprise clients incl.\ Boehringer Ingelheim; moved layout into Web Workers for large graphs.
+  \item Built a Go microservice for supply chain graph operations (traversal, expansion, filtering, batch operations) with MSAL authentication, moving performance-critical logic out of the browser and cutting computation time.
+  \item Shipped AI features: an assistant agent that operates graphs and tables via WebMCP tools, and cached LLM briefings for charts, alerts and KPIs; secured its database tools with per-user entitlements and read-only access.
+  \item Delivered a fleet and plant monitoring module for an industrial gases client (live truck map, trip timelines, air separation unit cockpit, tank thresholds) on new GraphQL resolvers and PostgreSQL schemas; sped up year views via query tuning and caching.
+\end{itemize}
+
+\vspace{2pt}
+
+%--- Education ---------------------------------------------------------------------
+\section{Education}
+
+\cventry{B.Sc. Computer Science and Artificial Intelligence}{Technische Hochschule Ingolstadt}{Oct 2025 – present}{Ingolstadt, Germany}
+
+\vspace{2pt}
+
+\cventry{B.Sc. Applied System Software}{ITMO University}{Sep 2023 – Aug 2024}{St. Petersburg, Russia}
+
+\vspace{2pt}
+
+%--- Projects ----------------------------------------------------------------------
+\section{Selected Projects}
+
+\project{Takt}{https://drive.google.com/file/d/16pgBHvTe87H7FH0wqmpuZSl-_D-gqNd2/view}
+  {Python · FastAPI · DuckDB · OpenAI API · Next.js · TypeScript}
+  {Dec 2026}
+  {
+    \item Agentic procurement workspace built at the CSEE $\times$ OpenAI Hackathon (\textbf{1st place overall} \& \textbf{1st place, Lio track}). Cross-checks a manufacturer's supplier documents against its SAP data to catch overpayments, unclaimed late-delivery penalties and stock shortages before a production line stops.
+    \item Built a data pipeline that classifies incoming files by content, reads scanned documents with an LLM, and runs 34 automated checks plus a day-by-day stock projection on DuckDB; every finding links back to its source rows and pages.
+  }
+
+\project{AriseNote}{https://arisenote.com}
+  {NuxtJS · GoFiber · PostgreSQL · Redis · AWS S3 · Stripe · Hetzner}
+  {2025 – present}
+  {
+    \item Solo-built B2C SaaS with interactive widgets integrating natively with the Notion API; Stripe subscriptions.
+    \item GoFiber, PostgreSQL, Redis and AWS S3 backend; NuxtJS SSR frontend; zero-downtime deploys on Hetzner.
+  }
+
+\project{TON City}{https://toncity.io}
+  {Vue 3 · TypeScript · GoFiber · PostgreSQL · PixiJS}
+  {2024 – 2025}
+  {
+    \item Web3 Telegram Mini App game with 15\,000+ MAU; architected and scaled from prototype to production.
+    \item Go microservices on PostgreSQL; PixiJS rendering tuned for low-end phones; zero-downtime deployments on Hetzner.
+  }
+
+\project{MathUp}{https://apps.apple.com/ru/app/mathup/id1589678155}
+  {React Native · TypeScript · Firebase · GraphQL}
+  {2023 – 2024}
+  {
+    \item iOS \& Android app for memorising mathematical formulae (Duolingo-style); 7\,500+ registered users.
+    \item Built with React Native and TypeScript; Firebase for auth and real-time sync; GraphQL for a flexible data layer.
+  }
+
+\project{Teeth.Check}{https://github.com/fm-projects/teeth-check}
+  {Django REST Framework · YOLOv4 · Celery}
+  {2022}
+  {
+    \item Caries detection web app built for the ``Digital Breakthrough'' hackathon (\textbf{1st place}). Integrated YOLOv4 via Celery; implemented Telegram-based authentication.
+  }
+
+\vspace{2pt}
+
+%--- Skills ------------------------------------------------------------------------
+\section{Technical Skills}
+
+\skillrow{Languages}{Python, TypeScript, Go, SQL, JavaScript, Java, C++}
+\skillrow{Backend}{FastAPI, Django, Flask, GoFiber, Gin, ExpressJS, REST APIs, GraphQL}
+\skillrow{Frontend}{React, Redux, NuxtJS, Vue 3, React Native, AntV G6, PixiJS}
+\skillrow{Databases}{PostgreSQL, PL/pgSQL, Firebase, Redis}
+\skillrow{Infrastructure}{Docker, Docker Compose, Nginx, Caddy, GitHub CI/CD, AWS S3, Hetzner}
+\skillrow{Concepts}{Algorithms \& data structures, computer networks, low-level architecture, microservices}
+
+\vspace{2pt}
+
+%--- Achievements ------------------------------------------------------------------
+\section{Achievements \& Awards}
+
+\begin{itemize}[leftmargin=1.2em, topsep=2pt, itemsep=1pt, parsep=0pt]
+  \item \textbf{CSEE $\times$ OpenAI Hackathon 2026} (Munich) — \textbf{1st place overall} \& \textbf{1st place, Lio track} (agentic procurement)
+  \item \textbf{``Digital Breakthrough''} — \textbf{1st place} 2022 (Ekaterinburg); 5th place, finalist 2023 (St. Petersburg)
+  \item \textbf{National Technological Olympiad} — Finalist 2022/23 (AI; Autonomous Transport) and 2021/22 (Big Data \& ML)
+  \item HSE Case Championship St. Petersburg — Prize-winner
+\end{itemize}
+
+\vspace{2pt}
+
+%--- Languages & Tests -------------------------------------------------------------
+\section{Languages \& Test Scores}
+
+\noindent
+\begin{tabularx}{\linewidth}{@{}X X X X@{}}
+  English — C1 & Russian — Native & SAT — 1470/1600 & CAE — 197/210 \textit{(2023)} \\
+\end{tabularx}
+
+%====================================================================================
+\end{document}
+%====================================================================================
