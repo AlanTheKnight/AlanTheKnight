@@ -1,5 +1,9 @@
 # Hi :wave:, I'm Maksim Gusev
 
+I'm a full-stack developer and a Computer Science & AI student at Technische Hochschule Ingolstadt, Germany. At [adago](https://adago.de) I build supply chain planning tools for enterprise clients: interactive graph views, Go services and AI assistants. On the side I build my own products, such as [AriseNote](https://arisenote.com). I mostly work in Go, TypeScript and Python.
+
+<a href="https://github.com/AlanTheKnight/AlanTheKnight/raw/master/CV.pdf"><img alt="Download CV" src="download-cv-btn.png" height="40"/></a>
+
 ## 📋 My projects
 
 <table>
